@@ -15,7 +15,7 @@ Pusula, Windows için Türkçe ve tamamen çevrimdışı bir kişisel çalışma
 - **Kelimeler ve Test:** 3000 İngilizce kelime, günlük hedef, aralıklı tekrar, yazmalı ve çoktan seçmeli test.
 - **Finans:** üç sekme. **Hesap defteri:** en fazla beş cüzdan; her cüzdanın kendi aylık özeti, kategori dökümü ve birikim hedefleri olur; birikime ayırdığın para o ayın kalanından düşer. İstersen bütün cüzdanların para eklediği ortak bir hedef de açarsın. **Son hareketler** listesi banka dökümü gibidir: her gelir, gider ve birikim hareketi tarihi ve saatiyle ayrı satırda durur; listede son 15 işlem tutulur (sayı Ayarlar’dan artırılır). **Abonelik ve faturalar:** tekrar eden ödemeler ve düzenli gelirler, vade sırası, aylık karşılık, “Ödendi” ile cüzdana kayıt; yaklaşan ödeme Bugün’de ve menüde görünür. **Varlıklar:** altın, döviz, hisse, banka, borç gibi kalemlerle net değer, dağılım ve zaman içindeki seyir. Fiyatları sen girersin; Pusula internete bağlanmaz.
 - **İstatistik:** haftalık özet (rutin tutma oranı dahil) ve son 14 günün grafikleri.
-- **Şifreler:** PIN veya parolayla şifrelenen kasa, güçlü şifre üretici, zayıf ve tekrar kullanılan şifre uyarısı.
+- **Şifreler:** PIN veya parolayla şifrelenen kasa, güçlü şifre üretici.
 - **Hızlı ekleme:** Ctrl+Alt+Boşluk ile Pusula arkadayken bile yapılacak ya da görev ekle.
 - **Yapay zekâ bağlantısı (MCP):** istersen Claude, Codex veya Gemini görevlerini ve notlarını okuyup yenisini ekleyebilir. Varsayılan olarak kapalıdır.
 

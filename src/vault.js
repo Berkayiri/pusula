@@ -12,11 +12,6 @@ function secretKind(value) {
   if (/^\d{6}$/.test(value)) return 'pin6';
   return value.length >= 8 && value.length <= 64 && /\D/.test(value) ? 'phrase' : null;
 }
-// Zayıf: 10 karakterden kısa ya da küçük harf, büyük harf, rakam ve işaret türlerinden en az üçünü içermiyor.
-function weakPassword(value) {
-  const kinds = [/[a-zçğıöşü]/, /[A-ZÇĞİÖŞÜ]/, /\d/, /[^\p{L}\d]/u].filter(pattern => pattern.test(value)).length;
-  return value.length < 10 || kinds < 3 || /^(.)\1+$/.test(value);
-}
 const RULE = 'Dört veya altı haneli bir PIN ya da en az sekiz karakterli bir parola gir.';
 const AAD = Buffer.from('Pusula kasa v1', 'utf8');
 
@@ -139,9 +134,7 @@ function createVault(filename, onLock, now = Date.now, idle = () => IDLE_MS) {
     },
     list() {
       requireUnlocked();
-      const counts = new Map();
-      for (const record of records) counts.set(record.password, (counts.get(record.password) || 0) + 1);
-      return records.map(({ password, ...record }) => ({ ...record, weak: weakPassword(password), reused: counts.get(password) > 1 }));
+      return records.map(({ password, ...record }) => record);
     },
     password(id) {
       requireUnlocked();
@@ -174,4 +167,4 @@ function createVault(filename, onLock, now = Date.now, idle = () => IDLE_MS) {
     }
   };
 }
-module.exports = { createVault, secretKind, weakPassword, deriveKey, encrypt, decrypt, IDLE_MS, LOCK_MS };
+module.exports = { createVault, secretKind, deriveKey, encrypt, decrypt, IDLE_MS, LOCK_MS };

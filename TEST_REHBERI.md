@@ -109,10 +109,9 @@ Denemeler için örnek görevler, notlar ve sahte şifreler kullan. Kendi verile
 
 1. **Şifreler**’e gir ve PIN’i yaz → Kayıtlar maskeli listelenir. Yazmaya başlayınca imleç tıklamadan arama kutusuna gider.
 2. **+ Yeni kayıt**’ta **Güçlü şifre üret**’e bas → 20 karakterlik şifre yazılır. Adres ve grup ekleyip kaydet.
-3. Kısa bir şifreyle ve aynı şifreyi kullanan iki kayıt ekle → “Zayıf” ve “Tekrar kullanılmış” rozetleri görünür.
-4. **Kopyala**’ya bas → Şifre panoya gider ve 30 saniye sonra panodan silinir.
-5. PIN’i beş kez yanlış gir → Kasa 60 saniye yeni girişe kapanır.
-6. Bir kasa kaydının adını genel aramaya yaz → Kasa kayıtları sonuçlarda görünmez.
+3. **Kopyala**’ya bas → Şifre panoya gider ve 30 saniye sonra panodan silinir.
+4. PIN’i beş kez yanlış gir → Kasa 60 saniye yeni girişe kapanır.
+5. Bir kasa kaydının adını genel aramaya yaz → Kasa kayıtları sonuçlarda görünmez.
 
 ## Arama, kısayollar, hızlı ekleme
 

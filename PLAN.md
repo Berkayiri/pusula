@@ -35,7 +35,7 @@ En önemli kural: mevcut kullanıcı verisi (görevler, notlar, kasa, kelime ile
 - Hesap defteri (Finans’ın ilk sekmesi; `src/money.js`, `data.money.wallets`): en fazla beş cüzdan, her birinde aylık gelir, gider, kalan; kategori dökümü; birikim hedefleri (ekle, çek). Kayıt ve hedef satırında görünür silme düğmesi (onaylı). Eski tek defter ilk açılışta kayıpsız "Ana cüzdan"a taşınır (`migrateWallets`); son cüzdan silinemez. İstatistik bütün cüzdanların toplamını kullanır; MCP’de `add_money_entry` isteğe bağlı cüzdan adı alır, `get_money_summary` cüzdan cüzdan ve toplam verir.
 - Notlar yeniden tasarlandı (v2.1): solda sayfa ağacı (`src/notes-ui.js`), sağda blok düzenleyici (`src/note-editor-ui.js`, yardımcıları `src/note-dom.js`, menüler `src/note-menu-ui.js`). Ayrıntılar aşağıda, "Notlar tasarım kararları"nda.
 - İstatistik ve haftalık özet (`src/insights.js`): bu hafta ve geçen hafta karşılaştırması, son 14 günün çubuk grafikleri, genel sayılar. Ayrıca veri saklanmaz, hepsi mevcut kayıtlardan hesaplanır.
-- Kasa: "Güçlü şifre üret" (20 karakter), listede "Zayıf" ve "Tekrar kullanılmış" rozetleri (`weakPassword`).
+- Kasa: "Güçlü şifre üret" (20 karakter). Listedeki "Zayıf" ve "Tekrar kullanılmış" rozetleri kullanıcı isteğiyle kaldırıldı (2026-12-23); geri ekleme.
 - Not dışa aktarma: PDF (`printToPDF` + `@media print`) ve Markdown (`notes.noteMarkdown`).
 - Hızlı ekleme: Ctrl+Alt+Boşluk küçük bir pencere açar (`quick.html`); kilitliyken de yalnızca ekleme yapar, veri okuyamaz. Ayarlar'dan kapatılabilir (`quickAdd`).
 - Kısayollar: altı kısayol Kısayollar sayfasından değiştirilir (`settings.shortcuts`, `editShortcuts`); yazı yazarken kullanılanlar ayrılmıştır.

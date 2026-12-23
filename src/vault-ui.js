@@ -103,8 +103,6 @@ function secretRow(record, groups) {
     button('Düzenle', () => editSecret(record, groups)));
   const marks = el('span', 'vault-marks');
   marks.append(el('span', 'badge vault-group', record.group || 'Grupsuz'));
-  if (record.weak) marks.append(el('span', 'badge urgent', 'Zayıf'));
-  if (record.reused) marks.append(el('span', 'badge urgent', 'Tekrar kullanılmış'));
   box.append(identity, marks, password, row);
   box.title = 'Sıralamak için sürükle';
   sortable(box, record.id, 'vault', (id, targetId, after) => change('vaultMove', { id, targetId, after }));

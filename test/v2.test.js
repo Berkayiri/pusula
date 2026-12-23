@@ -444,9 +444,7 @@ test('istatistik: son 14 gün, bu hafta ve geçen hafta sayıları', () => {
   assert.deepEqual([result.totals.testRate, result.totals.focusMinutes, result.totals.waiting], [75, 75, 1]);
 });
 
-test('zayıf şifre ölçütü ve not Markdown çıktısı', () => {
-  const { weakPassword } = require('../src/vault');
-  assert.deepEqual(['kısa1A!', 'sadecekucukharfler', 'Guclu-Sifre-2027', 'aaaaaaaaaaaa'].map(weakPassword), [true, true, false, true]);
+test('not Markdown çıktısı', () => {
   const { noteMarkdown } = require('../src/notes');
   const markdown = noteMarkdown({ title: 'Plan', tags: ['iş planı'], body: [
     { tag: 'h2', children: ['Başlık'] }, { tag: 'div', children: ['Düz ', { tag: 'b', children: ['kalın'] }, ' metin'] },
