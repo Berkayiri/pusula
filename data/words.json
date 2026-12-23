@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "en": "breakfast",
+    "tr": "kahvaltı",
+    "level": "A1",
+    "example_en": "I eat breakfast at 8.",
+    "example_tr": "Saat 8'de kahvaltı yaparım."
+  },
+  {
+    "id": 2,
+    "en": "apple",
+    "tr": "elma",
+    "level": "A1",
+    "example_en": "She eats an apple.",
+    "example_tr": "O bir elma yer."
+  },
+  {
+    "id": 3,
+    "en": "window",
+    "tr": "pencere",
+    "level": "A1",
+    "example_en": "Please open the window.",
+    "example_tr": "Lütfen pencereyi aç."
+  },
+  {
+    "id": 4,
+    "en": "water",
+    "tr": "su",
+    "level": "A1",
+    "example_en": "I drink water after lunch.",
+    "example_tr": "Öğle yemeğinden sonra su içerim."
+  },
+  {
+    "id": 5,
+    "en": "school",
+    "tr": "okul",
+    "level": "A1",
+    "example_en": "The school is near my house.",
+    "example_tr": "Okul evimin yakınında."
+  },
+  {
+    "id": 6,
+    "en": "garden",
+    "tr": "bahçe",
+    "level": "A1",
+    "example_en": "We play in the garden.",
+    "example_tr": "Bahçede oynarız."
+  },
+  {
+    "id": 7,
+    "en": "friend",
+    "tr": "arkadaş",
+    "level": "A1",
+    "example_en": "My friend lives nearby.",
+    "example_tr": "Arkadaşım yakında oturuyor."
+  },
+  {
+    "id": 8,
+    "en": "run",
+    "tr": "koşmak, çalıştırmak",
+    "level": "A1",
+    "example_en": "They run every morning.",
+    "example_tr": "Her sabah koşarlar."
+  },
+  {
+    "id": 9,
+    "en": "train",
+    "tr": "tren, eğitmek",
+    "level": "A2",
+    "example_en": "The train leaves at nine.",
+    "example_tr": "Tren dokuzda kalkar."
+  },
+  {
+    "id": 10,
+    "en": "borrow",
+    "tr": "ödünç almak",
+    "level": "A2",
+    "example_en": "Can I borrow your pen?",
+    "example_tr": "Kalemini ödünç alabilir miyim?"
+  },
+  {
+    "id": 11,
+    "en": "weather",
+    "tr": "hava durumu",
+    "level": "A2",
+    "example_en": "The weather is sunny today.",
+    "example_tr": "Bugün hava güneşli."
+  },
+  {
+    "id": 12,
+    "en": "quiet",
+    "tr": "sessiz, sakin",
+    "level": "A2",
+    "example_en": "This street is very quiet.",
+    "example_tr": "Bu sokak çok sessiz."
+  },
+  {
+    "id": 13,
+    "en": "light",
+    "tr": "ışık, hafif",
+    "level": "A2",
+    "example_en": "Turn on the light.",
+    "example_tr": "Işığı aç."
+  },
+  {
+    "id": 14,
+    "en": "improve",
+    "tr": "geliştirmek, iyileştirmek",
+    "level": "B1",
+    "example_en": "I want to improve my English.",
+    "example_tr": "İngilizcemi geliştirmek istiyorum."
+  },
+  {
+    "id": 15,
+    "en": "schedule",
+    "tr": "program, planlamak",
+    "level": "B1",
+    "example_en": "My schedule is full today.",
+    "example_tr": "Bugün programım dolu."
+  },
+  {
+    "id": 16,
+    "en": "decision",
+    "tr": "karar",
+    "level": "B1",
+    "example_en": "We made a decision together.",
+    "example_tr": "Birlikte bir karar verdik."
+  },
+  {
+    "id": 17,
+    "en": "avoid",
+    "tr": "kaçınmak",
+    "level": "B1",
+    "example_en": "I avoid driving at night.",
+    "example_tr": "Gece araba kullanmaktan kaçınırım."
+  },
+  {
+    "id": 18,
+    "en": "achieve",
+    "tr": "başarmak, ulaşmak",
+    "level": "B1",
+    "example_en": "She worked hard to achieve her goal.",
+    "example_tr": "Hedefine ulaşmak için çok çalıştı."
+  },
+  {
+    "id": 19,
+    "en": "reliable",
+    "tr": "güvenilir",
+    "level": "B2",
+    "example_en": "We need a reliable source.",
+    "example_tr": "Güvenilir bir kaynağa ihtiyacımız var."
+  },
+  {
+    "id": 20,
+    "en": "outcome",
+    "tr": "sonuç",
+    "level": "B2",
+    "example_en": "The outcome surprised everyone.",
+    "example_tr": "Sonuç herkesi şaşırttı."
+  }
+]

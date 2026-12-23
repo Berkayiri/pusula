@@ -1,0 +1,55 @@
+{
+  "name": "pusula",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Çevrimdışı kişisel planlama, not ve şifre kasası uygulaması",
+  "author": "Pusula",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "build:win": "electron-builder --win nsis --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.2.3",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "local.pusula.app",
+    "productName": "Pusula",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "data",
+        "to": "data",
+        "filter": [
+          "words*.json"
+        ]
+      }
+    ],
+    "npmRebuild": false,
+    "electronLanguages": [
+      "tr",
+      "en-US"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "src/icon.png",
+      "signExecutable": false
+    },
+    "nsis": {
+      "artifactName": "Pusula Setup.${ext}",
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerLanguages": [
+        "tr_TR"
+      ],
+      "language": "1055",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

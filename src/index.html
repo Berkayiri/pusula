@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:">
+  <title>Pusula</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="greeting.js"></script>
+  <script defer src="repeat.js"></script>
+  <script defer src="routines.js"></script>
+  <script defer src="money-view.js"></script>
+  <script defer src="alarm-sound.js"></script>
+  <script defer src="ui.js"></script>
+  <script defer src="todos-ui.js"></script>
+  <script defer src="calendar-ui.js"></script>
+  <script defer src="note-format.js"></script>
+  <script defer src="note-dom.js"></script>
+  <script defer src="note-table-ui.js"></script>
+  <script defer src="note-templates.js"></script>
+  <script defer src="note-menu-ui.js"></script>
+  <script defer src="note-editor-ui.js"></script>
+  <script defer src="notes-ui.js"></script>
+  <script defer src="words-ui.js"></script>
+  <script defer src="vault-ui.js"></script>
+  <script defer src="access-ui.js"></script>
+  <script defer src="planning-ui.js"></script>
+  <script defer src="settings-ui.js"></script>
+  <script defer src="extras-ui.js"></script>
+  <script defer src="finance-ui.js"></script>
+  <script defer src="routine-templates.js"></script>
+  <script defer src="routines-ui.js"></script>
+</head>
+<body class="app app-locked">
+  <main id="access" aria-labelledby="access-title"><h1 id="access-title">Pusula</h1></main>
+  <aside class="sidebar">
+    <div class="side-head">
+      <div class="brand"><img class="brand-mark" src="icon.png" alt=""><span class="brand-name">Pusula</span></div>
+      <button type="button" class="side-icon" id="nav-toggle"></button>
+    </div>
+    <nav id="navigation" aria-label="Bölümler"></nav>
+    <div class="side-foot">
+      <div id="side-utils" class="side-utils" role="group" aria-label="Diğer bölümler"></div>
+      <button type="button" class="sidebar-profile" id="profile-button" title="Ayarlar’ı aç"><span id="profile-avatar"></span><span id="profile-name"></span></button>
+    </div>
+  </aside>
+  <header class="window-bar"><div id="top-actions" class="window-tools"></div></header>
+  <main class="workspace" id="workspace">
+    <div id="content" class="content"></div>
+  </main>
+  <dialog id="modal"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
