@@ -100,6 +100,7 @@ function showMain() {
 const windowButtons = theme => ({ color: '#00000000', symbolColor: theme === 'light' ? '#3c3e4a' : '#c4c6d0', height: 40 });
 function safeWindow(options) {
   const window = new BrowserWindow({
+    icon: path.join(__dirname, 'icon.png'),
     ...options,
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'), contextIsolation: true,
@@ -441,7 +442,8 @@ const actions = new Map([
 ]);
 
 async function start() {
-  app.setAppUserModelId('local.pusula.app');
+  // Kaynaktan çalışan sürüm ayrı kimlik kullanır; yoksa Windows, kurulu Pusula'yı görev çubuğunda Electron adı ve simgesiyle gösterir.
+  app.setAppUserModelId(app.isPackaged ? 'local.pusula.app' : 'local.pusula.app.dev');
   session.defaultSession.webRequest.onBeforeRequest(
     { urls: ['http://*/*', 'https://*/*', 'ws://*/*', 'wss://*/*', 'ftp://*/*'] },
     (_details, callback) => callback({ cancel: true })

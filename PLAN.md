@@ -91,6 +91,10 @@ Kullanıcı uygulamayı beğendi ama “çok daha premium, daha profesyonel” b
 - Depoda kullanıcı verisi yoktur: `.cache/`, `dist/`, `node_modules/` yok sayılır. Kurulum dosyası depoya değil, GitHub’da **Releases** bölümüne elle eklenir (`dist/Pusula Setup.exe`).
 - Lisans dosyası henüz yok; kullanıcının kararı bekleniyor (MIT önerildi).
 
+### 2.0.1 · görev çubuğu simgesi
+
+- Kaynaktan çalışan sürüm (`npm start`) kurulu Pusula ile aynı Windows kimliğini (`local.pusula.app`) kullandığı için Electron, Başlat menüsüne bu kimlikle `Electron.lnk` yazıyordu; kurulu Pusula görev çubuğunda Electron simgesiyle görünüyordu. Kaynak sürüm artık `local.pusula.app.dev` kimliğini kullanır, bütün pencerelere `src/icon.png` simgesi verilir.
+
 ### Sıradaki işler
 
 1. Alarm sesi: kullanıcı 22 Aralık 2026’da mevcut üç sesin (Çan, Nabız, Yumuşak) yeterli olduğunu söyledi; internetten ses eklenmeyecek.
